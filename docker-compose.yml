@@ -1,0 +1,8 @@
+services:
+  kotlin:
+    build: .
+    container_name: kotlin-gradle-app
+    volumes:
+      - .:/app
+    working_dir: /app
+    user: "1000:1000"

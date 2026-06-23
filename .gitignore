@@ -1,0 +1,27 @@
+# --- Gradle e Build ---
+.gradle/
+build/
+/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# --- Log Files ---
+*.log
+logs/
+
+# --- IntelliJ IDEA ---
+.idea/
+*.iml
+*.iws
+out/
+
+# --- Visual Studio Code ---
+.vscode/
+
+# --- Sistema Operacional ---
+.DS_Store
+Thumbs.db
+
+# --- Docker ---
+.docker/
+# Descomente a linha abaixo se você costuma salvar arquivos .env com senhas locais
+# .env
