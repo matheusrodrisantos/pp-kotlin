@@ -1,5 +1,12 @@
 fun main() {
-    println("Hello World")
-    val somar = Somar()
-    println(somar.executar(2, 3))
+    
+    val notiticacaoEmail: Notificacao = EmailFactory().criarNotificacao()
+    notiticacaoEmail.enviar("Vamos que vamos Brasil")
+    
+    val notiticacaoSms: Notificacao = SmsFactory().criarNotificacao()
+    notiticacaoSms.enviar("Vamos que vamos Vinimalvadezaa")
+    
+    
+    val notiticacaoTelegram: Notificacao = TelegramFactory().criarNotificacao()
+    notiticacaoTelegram.enviar("Vamos que vamos Telegram")
 }

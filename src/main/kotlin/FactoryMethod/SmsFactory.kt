@@ -1,5 +1,5 @@
 class SmsFactory : NotificacaoFactory() {
-     override fun criarNotificacao(tipo: String): Notificacao {
+     override fun criarNotificacao(): Notificacao {
          return SmsNotificacao()
      }
  }
